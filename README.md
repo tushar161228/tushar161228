@@ -2,9 +2,9 @@
 
 # 👋 Hi, I'm Tushar Verma
 
-### Full Stack Developer | MERN | Java | DSA
+### Full Stack Developer | MERN Stack | Java | Machine Learning | DSA
 
-Building full-stack web applications and solving real-world problems with code.
+Building full-stack web applications and machine-learning solutions to solve real-world problems.
 
 <br>
 
@@ -48,15 +48,15 @@ Building full-stack web applications and solving real-world problems with code.
 
 💻 Full Stack Developer focused on the **MERN stack**
 
-🧠 Practicing **Data Structures & Algorithms using Java**
+🧠 Exploring **Machine Learning and Natural Language Processing**
 
-⚙️ Strengthening my **backend development and REST API skills**
+⚡ Practicing **Data Structures & Algorithms using Java**
 
-🚀 Building practical and scalable web applications
+⚙️ Interested in Backend Development and REST APIs
 
-🌱 Currently learning **TypeScript and AI-powered web applications**
+🚀 Building practical and scalable applications
 
-🎯 Looking for opportunities to grow as a **Software / Full Stack Developer**
+🎯 Aspiring Software / Full Stack Developer
 
 </td>
 
@@ -77,12 +77,12 @@ Building full-stack web applications and solving real-world problems with code.
 ### 💡 Current Focus
 
 - MERN Stack Development
+- Machine Learning
+- Natural Language Processing
 - Backend Development
 - REST APIs
 - Data Structures & Algorithms
 - Java
-- TypeScript
-- AI Integration
 
 </td>
 
@@ -95,171 +95,77 @@ Building full-stack web applications and solving real-world problems with code.
 
 ## 💻 Languages
 
-<table>
-<tr>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="55" height="55" alt="Java">
-<br>
-<b>Java</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="55" height="55" alt="JavaScript">
-<br>
-<b>JavaScript</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="55" height="55" alt="Python">
-<br>
-<b>Python</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5">
-<br>
-<b>HTML5</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3">
-<br>
-<b>CSS3</b>
-</td>
-
-</tr>
-</table>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=java,javascript,python,html,css" alt="Languages">
+</p>
 
 ---
 
 ## 🎨 Frontend Development
 
-<table>
-<tr>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="55" height="55" alt="React">
-<br>
-<b>React.js</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" width="55" height="55" alt="Tailwind CSS">
-<br>
-<b>Tailwind CSS</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="55" height="55" alt="Redux">
-<br>
-<b>Redux</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="55" height="55" alt="Vite">
-<br>
-<b>Vite</b>
-</td>
-
-</tr>
-</table>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite" alt="Frontend Technologies">
+</p>
 
 ---
 
 ## ⚙️ Backend Development
 
-<table>
-<tr>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies">
 
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js">
-<br>
-<b>Node.js</b>
-</td>
+<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API">
 
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="55" height="55" alt="Express.js">
-<br>
-<b>Express.js</b>
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/fluency/96/api-settings.png" width="55" height="55" alt="REST APIs">
-<br>
-<b>REST APIs</b>
-</td>
-
-</tr>
-</table>
+<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
+</p>
 
 ---
 
 ## 🗄️ Database
 
-<table>
-<tr>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB">
 
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" height="55" alt="MongoDB">
-<br>
-<b>MongoDB</b>
-</td>
+<img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas">
+</p>
 
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="55" height="55" alt="MongoDB Atlas">
-<br>
-<b>MongoDB Atlas</b>
-</td>
+---
 
-</tr>
-</table>
+## 🤖 Machine Learning & NLP
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python" alt="Python">
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+
+</p>
+
+### ML Concepts
+
+`Data Preprocessing` `Feature Scaling` `Train-Test Split`
+
+`K-Nearest Neighbors (KNN)` `TF-IDF Vectorization`
+
+`Text Classification` `Logistic Regression`
+
+`Model Evaluation` `Natural Language Processing`
 
 ---
 
 ## 🛠️ Tools & Platforms
 
-<table>
-<tr>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="55" height="55" alt="Git">
-<br>
-<b>Git</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub">
-<br>
-<b>GitHub</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="55" height="55" alt="VS Code">
-<br>
-<b>VS Code</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="55" height="55" alt="Postman">
-<br>
-<b>Postman</b>
-</td>
-
-<td align="center">
-<img src="https://raw.githubusercontent.com/thunderclient/thunder-client-support/main/images/thunder-icon.png" width="55" height="55" alt="Thunder Client">
-<br>
-<b>Thunder Client</b>
-</td>
-
-<td align="center">
-<img src="https://cdn.simpleicons.org/netlify/00C7B7" width="55" height="55" alt="Netlify">
-<br>
-<b>Netlify</b>
-</td>
-
-</tr>
-</table>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Developer Tools">
+</p>
 
 ---
 
@@ -268,64 +174,156 @@ Building full-stack web applications and solving real-world problems with code.
 <table>
 <tr>
 
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
-## 💼 Job Portal Website
+## 💼 Hire Loop
 
-A full-stack job portal application designed to connect **job seekers and recruiters**.
+### MERN Stack Job Portal
+
+A full-stack job portal designed to connect job seekers and recruiters through a single platform.
+
+**Features & Highlights**
+
+- Job portal application for candidates and recruiters.
+- Dedicated frontend and backend structure.
+- Full-stack application deployment.
+- Database integration using MongoDB.
 
 **Tech Stack**
 
-`React.js`  
-`Node.js`  
-`Express.js`  
-`MongoDB`
+`MongoDB` `Express.js` `React.js` `Node.js`
 
 <br>
 
-<a href="https://github.com/tushar161228">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white">
+<a href="https://hire-loop-psi.vercel.app/">
+<img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+</a>
+
+<a href="https://github.com/tushar161228/Hire-Loop">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
 </a>
 
 </td>
 
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+## 🫀 Heart Disease Prediction
+
+### Machine Learning Project
+
+A machine-learning application that predicts the likelihood of heart disease using patient health parameters.
+
+**Features & Highlights**
+
+- KNN-based prediction model.
+- Data preprocessing and feature scaling.
+- Trained ML model integration.
+- Interactive Streamlit interface.
+- Model and scaler saved using Joblib.
+
+**Tech Stack**
+
+`Python` `Scikit-learn` `KNN` `Pandas` `NumPy` `Streamlit`
+
+<br>
+
+<a href="https://heart-disease-prediction-tushar.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+</a>
+
+<a href="https://github.com/tushar161228/Heart-Disease-Prediction">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 🛡️ JobShield AI
+
+### Fake Job Prediction Using NLP & ML
+
+An NLP and machine-learning project that analyzes job descriptions and predicts whether a job posting may be fraudulent or genuine.
+
+**Features & Highlights**
+
+- Text preprocessing and cleaning.
+- TF-IDF vectorization.
+- Machine-learning classification.
+- Fake job detection using trained models.
+- Identification of potentially suspicious job descriptions.
+- Interactive Streamlit application.
+
+**Tech Stack**
+
+`Python` `NLP` `TF-IDF` `Scikit-learn` `Logistic Regression` `Streamlit`
+
+<br>
+
+<a href="https://jobshield-tushar.streamlit.app/">
+<img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+</a>
+
+<a href="https://github.com/tushar161228/JobShield-AI">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+</a>
+
+</td>
+
+<td width="50%" valign="top">
 
 ## 🛒 E-Commerce REST API
 
-Backend REST API for an e-commerce application.
+Backend REST API project for e-commerce operations.
 
 **Tech Stack**
 
-`Node.js`  
-`Express.js`  
-`MongoDB`
+`Node.js` `Express.js` `MongoDB`
 
 <br>
 
 <a href="https://github.com/tushar161228">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="E-Commerce API">
 </a>
 
 </td>
 
-<td width="33%" valign="top">
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
 
 ## 🔗 URL Shortener
 
-Backend service for generating and managing shortened URLs.
+A backend service designed to generate and manage shortened URLs.
 
 **Tech Stack**
 
-`Node.js`  
-`Express.js`  
-`MongoDB`
+`Node.js` `Express.js` `MongoDB`
 
 <br>
 
 <a href="https://github.com/tushar161228">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="URL Shortener">
 </a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🧠 Areas of Interest
+
+- Full Stack Development
+- Machine Learning
+- Natural Language Processing
+- Backend Development
+- REST API Development
+- Data Structures & Algorithms
 
 </td>
 
@@ -340,23 +338,19 @@ I regularly practice **Data Structures & Algorithms using Java**.
 
 <table>
 <tr>
-
 <td align="center">Arrays</td>
 <td align="center">Strings</td>
 <td align="center">Linked Lists</td>
 <td align="center">Stack & Queue</td>
 <td align="center">Binary Search</td>
-
 </tr>
 
 <tr>
-
 <td align="center">Trees</td>
 <td align="center">Graphs</td>
 <td align="center">Recursion</td>
 <td align="center">Backtracking</td>
 <td align="center">Dynamic Programming</td>
-
 </tr>
 </table>
 
@@ -368,9 +362,7 @@ I regularly practice **Data Structures & Algorithms using Java**.
 
 <a href="https://leetcode.com/u/tushar121248/">
 
-<img
-src="https://img.shields.io/badge/LeetCode-225%2B%20Problems%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=white"
-alt="LeetCode 225+ Problems Solved">
+<img src="https://img.shields.io/badge/LeetCode-Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
 
 </a>
 
@@ -378,9 +370,7 @@ alt="LeetCode 225+ Problems Solved">
 
 <a href="https://leetcode.com/u/tushar121248/">
 
-<img
-src="https://leetcard.jacoblin.cool/tushar121248?ext=heatmap&theme=dark"
-alt="Tushar Verma LeetCode Heatmap">
+<img src="https://leetcard.jacoblin.cool/tushar121248?ext=heatmap&theme=dark" alt="LeetCode Stats">
 
 </a>
 
@@ -390,62 +380,15 @@ alt="Tushar Verma LeetCode Heatmap">
 
 # 🌱 Currently Learning
 
-<table>
-<tr>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=typescript,nodejs,express" alt="Currently Learning">
+</p>
 
-<td align="center" width="150">
-
-<img
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg"
-width="55"
-height="55"
-alt="TypeScript">
-
-<br>
-
-<b>TypeScript</b>
-
-</td>
-
-<td align="center" width="150">
-
-<img
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
-width="55"
-height="55"
-alt="Advanced Node.js">
-
-<br>
-
-<b>Advanced Node.js</b>
-
-</td>
-
-<td align="center" width="150">
-
-<img
-src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg"
-width="55"
-height="55"
-alt="Backend Development">
-
-<br>
-
-<b>Backend Development</b>
-
-</td>
-
-<td valign="middle">
-
-- Advanced REST API development
+- Advanced REST API Development
 - Authentication & Authorization
 - Backend Architecture
-- AI integration with MERN applications
-
-</td>
-
-</tr>
-</table>
+- Machine Learning Applications
+- AI Integration with Web Applications
 
 ---
 
@@ -460,11 +403,7 @@ alt="Backend Development">
 
 <a href="https://leetcode.com/u/tushar121248/">
 
-<img
-src="https://cdn.simpleicons.org/leetcode/FFA116"
-width="55"
-height="55"
-alt="LeetCode">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="55" height="55" alt="LeetCode">
 
 <br><br>
 
@@ -472,7 +411,7 @@ alt="LeetCode">
 
 <br>
 
-225+ Problems
+Profile
 
 </a>
 
@@ -482,11 +421,7 @@ alt="LeetCode">
 
 <a href="https://www.geeksforgeeks.org/profile/tv161qadf">
 
-<img
-src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46"
-width="55"
-height="55"
-alt="GeeksforGeeks">
+<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="55" height="55" alt="GeeksforGeeks">
 
 <br><br>
 
@@ -533,11 +468,7 @@ Profile
 <img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="48" height="48" alt="GeeksforGeeks">
 </a>
 
-</div>
-
----
-
-<div align="center">
+<br><br>
 
 ### 🚀 Build • Learn • Solve • Improve
 
