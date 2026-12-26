@@ -332,13 +332,12 @@ Explore my GitHub repositories for more projects, experiments and development wo
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
-<a href="https://github.com/tushar161228">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tushar161228&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph" />
-</a>
+  <img
+    src="https://raw.githubusercontent.com/tushar161228/tushar161228/output/activity-graph.svg"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 </p>
-
----
-
 <!-- ===================== LEETCODE ===================== -->
 
 <h2 align="center">🧩 LeetCode Profile</h2>
