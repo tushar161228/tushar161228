@@ -1,294 +1,333 @@
 <div align="center">
 
-# 👋 Hi, I'm Tushar Verma
+<!-- ================= HEADER ================= -->
 
-### Full Stack Developer | MERN Stack | Java | Machine Learning | DSA
-
-Building full-stack web applications and machine-learning solutions to solve real-world problems.
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0F2027,50:203A43,100:2C5364&text=TUSHAR%20VERMA&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=45&desc=Full%20Stack%20Developer%20%7C%20Machine%20Learning%20Enthusiast&descSize=17&descAlignY=65" width="100%" alt="Tushar Verma Header">
 
 <br>
 
-<a href="https://www.linkedin.com/in/tushar-verma-054171291">
-<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="38" height="38" alt="LinkedIn">
-</a>
-&nbsp;&nbsp;&nbsp;
-
 <a href="https://github.com/tushar161228">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="38" height="38" alt="GitHub">
+<img src="https://komarev.com/ghpvc/?username=tushar161228&label=PROFILE%20VIEWS&color=6366F1&style=for-the-badge" alt="Profile Views">
 </a>
-&nbsp;&nbsp;&nbsp;
 
-<a href="https://leetcode.com/u/tushar121248/">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="38" height="38" alt="LeetCode">
-</a>
-&nbsp;&nbsp;&nbsp;
-
-<a href="https://www.geeksforgeeks.org/profile/tv161qadf">
-<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="38" height="38" alt="GeeksforGeeks">
+<a href="https://github.com/tushar161228?tab=followers">
+<img src="https://img.shields.io/github/followers/tushar161228?label=FOLLOWERS&style=for-the-badge&color=0EA5E9" alt="Followers">
 </a>
 
 <br><br>
 
+<a href="https://www.linkedin.com/in/tushar-verma-054171291">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
 <a href="https://github.com/tushar161228">
-<img src="https://komarev.com/ghpvc/?username=tushar161228&label=Profile%20Views&color=6A38C2&style=for-the-badge" alt="Profile Views">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+<a href="https://leetcode.com/u/tushar121248/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
+</a>
+
+<a href="https://www.geeksforgeeks.org/profile/tv161qadf">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white">
 </a>
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
+# 👨‍💻 About Me
+
 <table>
 <tr>
+<td width="60%" valign="middle">
 
-<td width="52%" valign="top">
+### Hi, I'm Tushar Verma! 👋
 
-## 👨‍💻 About Me
+🎓 B.Tech Computer Science Student at **Ajay Kumar Garg Engineering College, Ghaziabad**.
 
-🎓 **B.Tech Computer Science Student**
+💻 Full Stack Developer specializing in the **MERN Stack**.
 
-💻 Full Stack Developer focused on the **MERN stack**
+🤖 Exploring **Machine Learning and Natural Language Processing**.
 
-🧠 Exploring **Machine Learning and Natural Language Processing**
+🧠 Practicing Data Structures & Algorithms using **Java**.
 
-⚡ Practicing **Data Structures & Algorithms using Java**
+⚙️ Interested in building scalable applications and solving real-world problems.
 
-⚙️ Interested in Backend Development and REST APIs
-
-🚀 Building practical and scalable applications
-
-🎯 Aspiring Software / Full Stack Developer
+🚀 Passionate about learning new technologies and developing practical projects.
 
 </td>
 
-<td width="48%" valign="top">
+<td width="40%" align="center">
 
-## 🎓 Education
+<img src="https://skillicons.dev/icons?i=java,python,javascript,react,nodejs,mongodb&perline=3" width="220" alt="Technology Stack">
 
-### B.Tech Computer Science
+<br><br>
 
-**Ajay Kumar Garg Engineering College**
-
-📍 Ghaziabad, Uttar Pradesh
-
-📅 Graduation: **2027**
-
-<br>
-
-### 💡 Current Focus
-
-- MERN Stack Development
-- Machine Learning
-- Natural Language Processing
-- Backend Development
-- REST APIs
-- Data Structures & Algorithms
-- Java
+<img src="https://img.shields.io/badge/Focus-Full%20Stack%20%26%20ML-6366F1?style=for-the-badge">
 
 </td>
-
 </tr>
 </table>
 
 ---
 
-# 🚀 Tech Stack
+# 🛠️ Technical Skills
 
-## 💻 Languages
+<div align="center">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=java,javascript,python,html,css" alt="Languages">
-</p>
+### 💻 Programming Languages
 
----
+<br>
 
-## 🎨 Frontend Development
+<img src="https://skillicons.dev/icons?i=java,javascript,python,html,css&theme=dark" height="65" alt="Programming Languages">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite" alt="Frontend Technologies">
-</p>
+<br><br>
 
----
+### 🎨 Frontend Development
 
-## ⚙️ Backend Development
+<br>
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies">
+<img src="https://skillicons.dev/icons?i=react,redux,tailwind,vite&theme=dark" height="65" alt="Frontend Technologies">
 
-<img src="https://img.shields.io/badge/REST%20API-02569B?style=for-the-badge&logo=fastapi&logoColor=white" alt="REST API">
+<br><br>
 
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT">
-</p>
+### ⚙️ Backend Development
 
----
+<br>
 
-## 🗄️ Database
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" height="65" alt="Backend Technologies">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=mongodb" alt="MongoDB">
+<br><br>
 
-<img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB Atlas">
-</p>
+<img src="https://img.shields.io/badge/REST%20APIs-0EA5E9?style=for-the-badge&logo=fastapi&logoColor=white" height="30">
+<img src="https://img.shields.io/badge/JWT-7C3AED?style=for-the-badge&logo=jsonwebtokens&logoColor=white" height="30">
 
----
+<br><br>
 
-## 🤖 Machine Learning & NLP
+### 🗄️ Database
 
-<p align="left">
+<br>
 
-<img src="https://skillicons.dev/icons?i=python" alt="Python">
+<img src="https://skillicons.dev/icons?i=mongodb&theme=dark" height="65" alt="MongoDB">
 
-<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn">
+<br><br>
 
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
+<img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white">
 
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
+<br><br>
 
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit">
+### 🤖 Machine Learning & NLP
 
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter">
+<br>
 
-</p>
+<img src="https://skillicons.dev/icons?i=python&theme=dark" height="65" alt="Python">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+
+<br><br>
 
 ### ML Concepts
 
-`Data Preprocessing` `Feature Scaling` `Train-Test Split`
+<br>
 
-`K-Nearest Neighbors (KNN)` `TF-IDF Vectorization`
+<img src="https://img.shields.io/badge/KNN-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/TF--IDF-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Logistic%20Regression-0EA5E9?style=flat-square">
+<img src="https://img.shields.io/badge/Text%20Classification-14B8A6?style=flat-square">
+<img src="https://img.shields.io/badge/Feature%20Scaling-F59E0B?style=flat-square">
+<img src="https://img.shields.io/badge/Data%20Preprocessing-EC4899?style=flat-square">
 
-`Text Classification` `Logistic Regression`
+<br><br>
 
-`Model Evaluation` `Natural Language Processing`
+### 🔧 Tools & Platforms
 
----
+<br>
 
-## 🛠️ Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&theme=dark" height="65" alt="Developer Tools">
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel" alt="Developer Tools">
-</p>
+</div>
 
 ---
 
 # 🚀 Featured Projects
 
+<div align="center">
+
+### My Projects
+
+*Building practical solutions using Web Development, Machine Learning and NLP.*
+
+</div>
+
 <table>
 <tr>
 
+<!-- HIRE LOOP -->
+
 <td width="50%" valign="top">
+
+<div align="center">
 
 ## 💼 Hire Loop
 
-### MERN Stack Job Portal
+<img src="https://img.shields.io/badge/MERN-Full%20Stack-6366F1?style=for-the-badge">
 
-A full-stack job portal designed to connect job seekers and recruiters through a single platform.
+</div>
 
-**Features & Highlights**
+A full-stack job portal designed to connect job seekers and recruiters through a unified platform.
 
-- Job portal application for candidates and recruiters.
-- Dedicated frontend and backend structure.
-- Full-stack application deployment.
-- Database integration using MongoDB.
+**Key Highlights**
 
-**Tech Stack**
+- Job portal for candidates and recruiters.
+- Separate frontend and backend architecture.
+- MongoDB database integration.
+- Full-stack web application deployment.
 
-`MongoDB` `Express.js` `React.js` `Node.js`
+**Technologies**
 
-<br>
+`React.js` `Node.js` `Express.js` `MongoDB`
+
+<div align="center">
 
 <a href="https://hire-loop-psi.vercel.app/">
-<img src="https://img.shields.io/badge/Live_Demo-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-00C7B7?style=for-the-badge&logo=vercel&logoColor=white">
 </a>
 
 <a href="https://github.com/tushar161228/Hire-Loop">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+</div>
 
 </td>
 
+<!-- HEART DISEASE -->
+
 <td width="50%" valign="top">
+
+<div align="center">
 
 ## 🫀 Heart Disease Prediction
 
-### Machine Learning Project
+<img src="https://img.shields.io/badge/Machine%20Learning-KNN-F7931E?style=for-the-badge">
+
+</div>
 
 A machine-learning application that predicts the likelihood of heart disease using patient health parameters.
 
-**Features & Highlights**
+**Key Highlights**
 
 - KNN-based prediction model.
 - Data preprocessing and feature scaling.
 - Trained ML model integration.
+- Model serialization using Joblib.
 - Interactive Streamlit interface.
-- Model and scaler saved using Joblib.
 
-**Tech Stack**
+**Technologies**
 
-`Python` `Scikit-learn` `KNN` `Pandas` `NumPy` `Streamlit`
+`Python` `KNN` `Scikit-learn` `Pandas` `NumPy`
 
-<br>
+<div align="center">
 
 <a href="https://heart-disease-prediction-tushar.streamlit.app/">
-<img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 </a>
 
 <a href="https://github.com/tushar161228/Heart-Disease-Prediction">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
-</td>
+</div>
 
+</td>
 </tr>
 
 <tr>
 
+<!-- JOBSHIELD -->
+
 <td width="50%" valign="top">
+
+<div align="center">
 
 ## 🛡️ JobShield AI
 
-### Fake Job Prediction Using NLP & ML
+<img src="https://img.shields.io/badge/NLP%20%2B%20ML-Text%20Classification-8B5CF6?style=for-the-badge">
 
-An NLP and machine-learning project that analyzes job descriptions and predicts whether a job posting may be fraudulent or genuine.
+</div>
 
-**Features & Highlights**
+An NLP and machine-learning application that analyzes job descriptions to identify potentially fraudulent job postings.
+
+**Key Highlights**
 
 - Text preprocessing and cleaning.
-- TF-IDF vectorization.
+- TF-IDF feature extraction.
 - Machine-learning classification.
-- Fake job detection using trained models.
-- Identification of potentially suspicious job descriptions.
+- Fake job detection.
+- Suspicious keyword identification.
 - Interactive Streamlit application.
 
-**Tech Stack**
+**Technologies**
 
-`Python` `NLP` `TF-IDF` `Scikit-learn` `Logistic Regression` `Streamlit`
+`Python` `NLP` `TF-IDF` `Scikit-learn` `Logistic Regression`
 
-<br>
+<div align="center">
 
 <a href="https://jobshield-tushar.streamlit.app/">
-<img src="https://img.shields.io/badge/Live_Demo-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Live Demo">
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white">
 </a>
 
 <a href="https://github.com/tushar161228/JobShield-AI">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code">
+<img src="https://img.shields.io/badge/SOURCE%20CODE-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+</div>
 
 </td>
 
+<!-- ECOMMERCE -->
+
 <td width="50%" valign="top">
+
+<div align="center">
 
 ## 🛒 E-Commerce REST API
 
-Backend REST API project for e-commerce operations.
+<img src="https://img.shields.io/badge/Backend-REST%20API-0EA5E9?style=for-the-badge">
 
-**Tech Stack**
+</div>
 
-`Node.js` `Express.js` `MongoDB`
+A backend-focused REST API project for e-commerce operations.
 
-<br>
+**Technologies**
+
+`Node.js` `Express.js` `MongoDB` `JavaScript`
+
+<br><br>
+
+**Project Repository**
+
+<!-- Replace this with your actual E-Commerce API repository URL -->
+
+<div align="center">
 
 <a href="https://github.com/tushar161228">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="E-Commerce API">
+<img src="https://img.shields.io/badge/GITHUB%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+</div>
 
 </td>
 
@@ -296,34 +335,67 @@ Backend REST API project for e-commerce operations.
 
 <tr>
 
+<!-- URL SHORTENER -->
+
 <td width="50%" valign="top">
+
+<div align="center">
 
 ## 🔗 URL Shortener
 
-A backend service designed to generate and manage shortened URLs.
+<img src="https://img.shields.io/badge/Backend-Web%20Application-14B8A6?style=for-the-badge">
 
-**Tech Stack**
+</div>
 
-`Node.js` `Express.js` `MongoDB`
+A backend service designed to convert long URLs into shorter, shareable links.
 
-<br>
+**Technologies**
+
+`Node.js` `Express.js` `MongoDB` `JavaScript`
+
+<br><br>
+
+**Project Repository**
+
+<!-- Replace this with your actual URL Shortener repository URL -->
+
+<div align="center">
 
 <a href="https://github.com/tushar161228">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="URL Shortener">
+<img src="https://img.shields.io/badge/GITHUB%20REPOSITORY-181717?style=for-the-badge&logo=github&logoColor=white">
 </a>
+
+</div>
 
 </td>
 
 <td width="50%" valign="top">
 
-## 🧠 Areas of Interest
+<div align="center">
 
-- Full Stack Development
-- Machine Learning
-- Natural Language Processing
-- Backend Development
-- REST API Development
-- Data Structures & Algorithms
+## 🎯 Areas of Interest
+
+<br>
+
+<img src="https://img.shields.io/badge/Full%20Stack%20Development-6366F1?style=for-the-badge">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-F7931E?style=for-the-badge">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Natural%20Language%20Processing-8B5CF6?style=for-the-badge">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Backend%20Development-0EA5E9?style=for-the-badge">
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-14B8A6?style=for-the-badge">
+
+</div>
 
 </td>
 
@@ -334,44 +406,44 @@ A backend service designed to generate and manage shortened URLs.
 
 # 🧠 Data Structures & Algorithms
 
+<div align="center">
+
 I regularly practice **Data Structures & Algorithms using Java**.
 
-<table>
-<tr>
-<td align="center">Arrays</td>
-<td align="center">Strings</td>
-<td align="center">Linked Lists</td>
-<td align="center">Stack & Queue</td>
-<td align="center">Binary Search</td>
-</tr>
+<br>
 
-<tr>
-<td align="center">Trees</td>
-<td align="center">Graphs</td>
-<td align="center">Recursion</td>
-<td align="center">Backtracking</td>
-<td align="center">Dynamic Programming</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/Arrays-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/Strings-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/Linked%20Lists-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/Stack%20%26%20Queue-6366F1?style=flat-square">
+<img src="https://img.shields.io/badge/Binary%20Search-6366F1?style=flat-square">
+
+<br>
+
+<img src="https://img.shields.io/badge/Trees-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Graphs-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Recursion-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Backtracking-8B5CF6?style=flat-square">
+<img src="https://img.shields.io/badge/Dynamic%20Programming-8B5CF6?style=flat-square">
+
+</div>
 
 ---
 
-# 🔥 LeetCode
+# 🔥 LeetCode Statistics
 
 <div align="center">
 
 <a href="https://leetcode.com/u/tushar121248/">
 
-<img src="https://img.shields.io/badge/LeetCode-Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+<img src="https://leetcard.jacoblin.cool/tushar121248?theme=dark&font=Baloo&ext=heatmap" width="500" alt="LeetCode Statistics">
 
 </a>
 
 <br><br>
 
 <a href="https://leetcode.com/u/tushar121248/">
-
-<img src="https://leetcard.jacoblin.cool/tushar121248?ext=heatmap&theme=dark" alt="LeetCode Stats">
-
+<img src="https://img.shields.io/badge/LeetCode-Visit%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white">
 </a>
 
 </div>
@@ -380,63 +452,19 @@ I regularly practice **Data Structures & Algorithms using Java**.
 
 # 🌱 Currently Learning
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=typescript,nodejs,express" alt="Currently Learning">
-</p>
-
-- Advanced REST API Development
-- Authentication & Authorization
-- Backend Architecture
-- Machine Learning Applications
-- AI Integration with Web Applications
-
----
-
-# 💻 Coding Profiles
-
 <div align="center">
 
-<table>
-<tr>
-
-<td align="center" width="200">
-
-<a href="https://leetcode.com/u/tushar121248/">
-
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="55" height="55" alt="LeetCode">
+<img src="https://skillicons.dev/icons?i=typescript,nodejs,express&theme=dark" height="65" alt="Learning Technologies">
 
 <br><br>
 
-<b>LeetCode</b>
-
-<br>
-
-Profile
-
-</a>
-
-</td>
-
-<td align="center" width="200">
-
-<a href="https://www.geeksforgeeks.org/profile/tv161qadf">
-
-<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="55" height="55" alt="GeeksforGeeks">
-
-<br><br>
-
-<b>GeeksforGeeks</b>
-
-<br>
-
-Profile
-
-</a>
-
-</td>
-
-</tr>
-</table>
+| Area | Focus |
+|:---:|:---|
+| Backend | Advanced Node.js & Express |
+| APIs | REST API Architecture |
+| Security | Authentication & Authorization |
+| Development | TypeScript |
+| AI/ML | Practical ML Applications |
 
 </div>
 
@@ -447,30 +475,29 @@ Profile
 <div align="center">
 
 <a href="https://www.linkedin.com/in/tushar-verma-054171291">
-<img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="48" height="48" alt="LinkedIn">
+<img src="https://skillicons.dev/icons?i=linkedin" width="60" alt="LinkedIn">
 </a>
-
 &nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://github.com/tushar161228">
-<img src="https://cdn.simpleicons.org/github/FFFFFF" width="48" height="48" alt="GitHub">
+<img src="https://skillicons.dev/icons?i=github" width="60" alt="GitHub">
 </a>
-
 &nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://leetcode.com/u/tushar121248/">
-<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="48" height="48" alt="LeetCode">
+<img src="https://cdn.simpleicons.org/leetcode/FFA116" width="60" alt="LeetCode">
 </a>
-
 &nbsp;&nbsp;&nbsp;&nbsp;
 
 <a href="https://www.geeksforgeeks.org/profile/tv161qadf">
-<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="48" height="48" alt="GeeksforGeeks">
+<img src="https://cdn.simpleicons.org/geeksforgeeks/2F8D46" width="60" alt="GeeksforGeeks">
 </a>
 
 <br><br>
 
-### 🚀 Build • Learn • Solve • Improve
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%" alt="Footer">
+
+### 🚀 BUILD • LEARN • SOLVE • IMPROVE
 
 <i>Always learning, building and improving.</i>
 
